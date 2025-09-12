@@ -1,1 +1,1 @@
-Welcome to the Congressional-Hackathon wiki!
+Welcome to the Congressional-Hackathon wiki! This is a great place to contribute your ideas.
