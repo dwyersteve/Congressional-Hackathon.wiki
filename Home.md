@@ -56,3 +56,116 @@ Welcome to the Congressional-Hackathon wiki! This is a great place to contribute
 * There’s a useful tool to look at what members of congress say in their emails to constituents, DC Inbox. https://www.dcinbox.com/
 * The Congressional Bioguide is terse, but they do link to official photos and have a unique ID for every member of congress. https://bioguide.congress.gov/
 * There’s a surprisingly useful House phone directory with good download capabilities. https://directory.house.gov/. The congress is in the process of exploring whether to create a congress-wise phone directory (including issue areas).
+
+
+# Legislative Branch Data Inventory
+
+### Main Websites
+| Data Source | Format/Standard | Data Origin | Categories | Update Frequency | Publisher |
+| --- | --- | --- | --- | --- | --- |
+| house.gov | N/A | No | Members, Legislation, Events, Other | Daily | House CAO |
+| senate.gov | N/A | Yes | Members, Legislation, Events, Other | Daily | Senate |
+| loc.gov | N/A | Yes | Other | Daily | LOC |
+| gpo.gov | PDF, XML | Yes | Other | Daily | GPO |
+| cbo.gov | PDF, XLSX | Yes | Legislation | As published | CBO |
+| gao.gov | PDF, XLSX | Yes | Other | As published | GAO |
+| crs.gov | PDF | Yes | Other | As published | CRS |
+| clerk.house.gov | N/A | Yes | Members, Legislation, Events, Other | Daily | House Clerk |
+| congress.gov | XML, JSON, USLM | No | Members, Legislation, Events, Other | Real-time | LOC |
+| govinfo.gov | XML, TXT, USLM | No | Members, Legislation, Events, Other | Daily | GPO |
+
+### Members Data
+| Data Source | Format/Standard | Data Origin | Categories | Update Frequency | Publisher |
+| --- | --- | --- | --- | --- | --- |
+| member-info.house.gov/members.xml | XML | Yes | Members | Daily | House Clerk |
+| clerk.house.gov/xml/lists/MemberData.xml | XML | Yes | Members | Daily | House Clerk |
+| bioguide.congress.gov | XML, JSON | Yes | Members | As updated | LOC, House and Senate Historians |
+| www.senate.gov/general/committee_membership/
+committee_memberships_SSAP.xml | XML | Yes | Members | As updated | Senate |
+| www.senate.gov/general/contact_information/senators_cfm.xml | XML | Yes | Members | As updated | Senate |
+| www.senate.gov/legislative/LIS_MEMBER/cvc_member_data.xml | XML | Yes | Members | Daily | Senate |
+
+### Legislation Data
+| Data Source | Format/Standard | Data Origin | Categories | Update Frequency | Publisher |
+| --- | --- | --- | --- | --- | --- |
+| api.congress.gov | XML, JSON, USLM | No | Legislation | Real-time | LOC |
+| api.govinfo.gov | API | No | Legislation, Other | Real-time | GPO |
+| congress.gov | XML, JSON, USLM | No | Legislation | Real-time | LOC |
+| uscode.house.gov | XML, XHTML | Yes | Legislation | As updated | House OLRC |
+| clerk.house.gov/legislative/legvotes.aspx | XML | Yes | Legislation | Real-time | House Clerk |
+| docs.house.gov/floor | XML | Yes | Legislation | Real-time | House |
+| www.senate.gov/legislative/LIS/roll_call_lists/ | XML | Yes | Legislation | Real-time | Senate |
+| www.senate.gov/legislative/LIS/roll_call_votes/ | XML | Yes | Legislation | Real-time | Senate |
+| govinfo.gov/bulkdata/BILLS | XML | No | Legislation | Daily | GPO |
+
+### Events Data
+| Data Source | Format/Standard | Data Origin | Categories | Update Frequency | Publisher |
+| --- | --- | --- | --- | --- | --- |
+| clerk.house.gov/floorsummary/floor-download.aspx | Various | Yes | Events | Real-time | House Clerk |
+| docs.house.gov/committee | XML | Yes | Events | Daily | House |
+| www.senate.gov/legislative/2025_schedule.xml | XML | Yes | Events | Daily | Senate |
+| www.senate.gov/general/committee_schedules/hearings.xml | XML | Yes | Events | Daily | Senate |
+| www.senate.gov/legislative/LIS/floor_activity/ | XML | Yes | Events | Real-time | Senate |
+
+### Senate Nominations & Appointments
+| Data Source | Format/Standard | Data Origin | Categories | Update Frequency | Publisher |
+| --- | --- | --- | --- | --- | --- |
+| www.senate.gov/legislative/LIS/nominations/
+NomCivilianPendingCommittee.xml | XML | Yes | Other | Daily | Senate |
+| www.senate.gov/legislative/LIS/nominations/NomPrivileged.xml | XML | Yes | Other | Daily | Senate |
+| www.senate.gov/legislative/LIS/nominations/NomCivilianConfirmed.xml | XML | Yes | Other | Daily | Senate |
+| www.senate.gov/legislative/LIS/nominations/NomCivilianPendingCalendar.xml | XML | Yes | Other | Daily | Senate |
+| www.senate.gov/legislative/LIS/nominations/
+NomNonCivilianPendingCommittee.xml | XML | Yes | Other | Daily | Senate |
+| www.senate.gov/legislative/LIS/nominations/NomNonCivilianConfirmed.xml | XML | Yes | Other | Daily | Senate |
+| www.senate.gov/legislative/LIS/nominations/
+NomNonCivilianPendingCalendar.xml | XML | Yes | Other | Daily | Senate |
+| www.senate.gov/legislative/LIS/nominations/NomWithdrawn.xml | XML | Yes | Other | Daily | Senate |
+| www.senate.gov/legislative/LIS/nominations/NomFailedOrReturned.xml | XML | Yes | Other | Daily | Senate |
+
+### Regulations & Federal Documents
+| Data Source | Format/Standard | Data Origin | Categories | Update Frequency | Publisher |
+| --- | --- | --- | --- | --- | --- |
+| govinfo.gov/bulkdata/CFR | XML | No | Other | Annual | GPO |
+| govinfo.gov/bulkdata/ECFR | XML | No | Other | Daily | GPO |
+| govinfo.gov/bulkdata/FR | XML | No | Other | Daily | GPO |
+| govinfo.gov/bulkdata/GOVMAN | XML | No | Other | As updated | GPO |
+| govinfo.gov/bulkdata/HMAN | XML | No | Other | Biennial | GPO |
+| govinfo.gov/bulkdata/PAI | XML | No | Other | As updated | GPO |
+| govinfo.gov/bulkdata/PPP | XML | No | Other | As published | GPO |
+
+### Other Data & General Resources
+| Data Source | Format/Standard | Data Origin | Categories | Update Frequency | Publisher |
+| --- | --- | --- | --- | --- | --- |
+| live.house.gov – House video and floor | N/A | Yes | Streaming Video | Real-time | House Clerk |
+| www.senate.gov/legislative/floor_activity_pail.htm | N/A | Yes | Streaming Video | Real-time | Senate SAA |
+| directory.house.gov – House staffers | XML, JSON | Yes | Staff | Daily | House Clerk |
+| crsreports.congress.gov – CRS reports | PDF | Yes | Other | Weekly | LOC |
+| innovations.gao.gov – GAO Innovations Lab | N/A | Yes | Other | As needed | GAO |
+| history.house.gov | N/A | Yes | Other | As needed | House Historian |
+| xml.house.gov | N/A | Yes | Other | As needed | House |
+| oce.house.gov | N/A | Yes | Other | As needed | House OCE |
+| aoc.gov | N/A | Yes | Other | As needed | AOC |
+| visitthecapitol.gov | N/A | Yes | Other | As needed | AOC |
+| www.senate.gov/general/XML.htm | XML | Yes | Various | Various | Senate |
+|  |  |  |  |  |  |
+
+### Non-Public Data Sources
+| Data Source | Format/Standard | Data Origin | Categories | Update Frequency | Publisher |
+| --- | --- | --- | --- | --- | --- |
+| webster.senate.gov - intranet | N/A |  |  |  |  |
+| Housenet.house.gov - intranet | N/A |  |  |  |  |
+| memrec.house.gov – Member and senior staff photos | N/A | Yes | Members, Staff | Daily | House Clerk |
+| calendar.house.gov – central calendar for floor and committees | JSON | Yes | Events | Real-time | House CAO |
+| legidex.house.gov – staffer data | N/A | Yes* | Staff | Daily | House CAO |
+|  |  |  |  |  |  |
+
+### External Relevant Resources
+| Data Source | Format/Standard | Data Origin | Categories | Update Frequency | Publisher |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/unitedstates - A shared commons of data and tools for the United States, mostly Congress related |  |  |  |  |  |
+| https://domewatch.us/ - House Democratic Leadership floor info |  |  |  |  |  |
+| https://congressionaldata.org/a-biased-yet-reliable-guide-to-sources-of-information-and-data-about-congress/ - |  |  |  |  |  |
+| https://flatgithub.com/cisagov/dotgov-data |  |  |  |  |  |
+| https://www.govtrack.us/ - outside Congress tracker |  |  |  |  |  |
+|  |  |  |  |  |  |
